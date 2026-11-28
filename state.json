@@ -405,5 +405,29 @@
       ],
       "at": "2026-11-24T17:00:02.675Z"
     }
+  },
+  "post22": {
+    "ig": {
+      "bufferId": "6b0abb6e669c22f85deadfa0",
+      "dueAt": "2026-11-28T17:00:00.000Z",
+      "status": "scheduled"
+    },
+    "x": {
+      "bufferId": "6b0abb6f669c22f85deadfe3",
+      "dueAt": "2026-11-28T17:00:00.000Z",
+      "status": "scheduled"
+    },
+    "tg": {
+      "messageId": 98,
+      "messageIds": [
+        98,
+        99,
+        100,
+        101,
+        102,
+        103
+      ],
+      "at": "2026-11-28T17:00:01.985Z"
+    }
   }
 }
