@@ -13,13 +13,12 @@ h1{{font-family:Doran,Vazirmatn;font-weight:800;font-size:76px;line-height:1.3;c
 .hl{{font-family:Doran,Vazirmatn;font-weight:800;color:#836a27;font-size:56px;line-height:1.75}}
 .b{{font-size:38px;line-height:2;text-align:center;text-wrap:balance}}
 .by{{color:#1c1a16;font-size:32px}}
-.cta{{color:#1c1a16;font-weight:700;font-size:42px;margin-top:14px}}.lk{{direction:ltr;color:#1c1a16;font-weight:700;font-size:40px;letter-spacing:.06em}}
+.cta{{color:#1c1a16;font-weight:700;font-size:42px;margin-top:14px}}.lk{{direction:ltr;color:#836a27;font-weight:700;font-size:40px;letter-spacing:.06em}}
 </style></head><body><div class="f1"></div><div class="f2"></div><div class="w">
 <div class="k">از نقدِ دلیر</div>
 <h1>رستگاری به بهای قطع عضو</h1>
 <div class="b">هستند داستان هایی که در آنها مهمانی گرفته می شود. یا یکی از شخصیت های داستان، از یخچال آبجو بیرون می آورد و روی یک کاناپه لم می دهد و به تلویزیون خیره می شود.</div>
 <div class="b">اما برای خواندن این اتفاقات متعارف در داستانهای اوانسن وقتتان را تلف نکنید. در داستان های اوانسن از این خبرها نیست. در یخچال باز می‌شود، ولی به جای آبجو، کله ای قطع شده در آن وجود دارد. کاراکتر روی کاناپه غرق خون شده لم می دهد، مهمانی شبانه برگزار می‌شود و طی آن، افراد، اعضای بدنشان را قطع می‌کنند. بله آقای اوانسن شما را به دل این گونه فضاهایی می برد.</div>
-<div class="by">دلیر</div>
 <div class="cta">نقد کامل را در دیوان بخوان</div><div class="lk">diwan.center</div>
 </div></body></html>"""
 open('out/_story_excerpt.html','w').write(html)
