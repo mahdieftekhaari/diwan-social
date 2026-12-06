@@ -445,5 +445,29 @@
       "messageId": 104,
       "at": "2026-12-04T17:00:01.334Z"
     }
+  },
+  "post24": {
+    "ig": {
+      "skipped": "missed window"
+    },
+    "x": {
+      "skipped": "missed window"
+    },
+    "tg": {
+      "messageId": 105,
+      "messageIds": [
+        105,
+        106,
+        107,
+        108,
+        109,
+        110,
+        111,
+        112,
+        113,
+        114
+      ],
+      "at": "2026-12-06T19:04:59.121Z"
+    }
   }
 }
