@@ -6,20 +6,20 @@ fa=lambda n:str(n).translate(FA)
 KICK='سیمای خیال'
 TAG='تصویر ساخته‌شده با هوش مصنوعی'
 S=[
- dict(k='img',art='assets/hospital.png',kick=True,title='طاعون',sub='از رمان «طاعون»، آلبر کامو'),
- dict(k='text',title='درباره‌ی طاعون',paras=[
-  '«طاعون» (۱۹۴۷) نوشتهٔ آلبر کامو، روایت شهر اوران (وهران) در دهه‌ی ۱۹۴۰ است؛ شهری که ناگهان با یک بیماری روبه‌رو می‌شود و دروازه‌هایش بسته می‌شود.',
-  'دکتر ریو پزشک و راوی داستان است. تارو مسافری‌ست که گروه داوطلب برای مقابله با بیماری می‌سازد. رامبر روزنامه‌نگاری پاریسی‌ست که در شهر گیر افتاده. پدر پانلو کشیشی یسوعی‌ست و گران کارمند ساده‌ی شهرداری.',
-  'کوتار مردی مضطرب و پنهان‌کار است، دکتر کاستل پزشکی سالخورده، و مادر ریو زنی آرام که کنار پسرش می‌ماند.',
+ dict(k='img',art='assets/bj_cover.png',kick=True,title='حباب شیشه‌ای',sub='از رمان «حباب شیشه‌ای»، سیلویا پلات'),
+ dict(k='text',title='درباره‌ی حباب شیشه‌ای',paras=[
+  '«حباب شیشه‌ای» (۱۹۶۳) تنها رمان سیلویا پلات، شاعر آمریکایی، است. داستان در تابستان ۱۹۵۳ آغاز می‌شود؛ وقتی دختری دانشجو برای کارآموزی در یک مجله به نیویورک می‌آید.',
+  'استر گرین‌وود راوی داستان است. دورین، بتسی و هیلدا هم‌دوره‌های او در مجله‌اند و جِی سی رئیس او در آن‌جاست.',
+  'کنستانتین مترجم هم‌زمان در سازمان ملل است، بادی ویلارد دانشجوی پزشکی و آشنای قدیمی استر، و خانم گرین‌وود مادر او.',
  ]),
- dict(k='img',art='assets/rieux.png',title='دکتر ریو'),
- dict(k='img',art='assets/tarrou.png',title='تارو'),
- dict(k='img',art='assets/rambert.png',title='رامبر'),
- dict(k='img',art='assets/paneloux.png',title='پدر پانلو'),
- dict(k='img',art='assets/grand.png',title='گران'),
- dict(k='img',art='assets/cottard.png',title='کوتار'),
- dict(k='img',art='assets/castel.png',title='دکتر کاستل'),
- dict(k='img',art='assets/mother.png',title='مادر دکتر ریو'),
+ dict(k='img',art='assets/bj_esther.png',title='استر گرین‌وود'),
+ dict(k='img',art='assets/bj_doreen.png',title='دورین'),
+ dict(k='img',art='assets/bj_betsy.png',title='بتسی'),
+ dict(k='img',art='assets/bj_jaycee.png',title='جِی سی'),
+ dict(k='img',art='assets/bj_hilda.png',title='هیلدا'),
+ dict(k='img',art='assets/bj_constantin.png',title='کنستانتین'),
+ dict(k='img',art='assets/bj_buddy.png',title='بادی ویلارد'),
+ dict(k='img',art='assets/bj_mother.png',title='مادر استر'),
 ]
 N=len(S)
 SIZES={'ig':(1080,1350),'tg':(1280,720),'x':(1600,900)}
