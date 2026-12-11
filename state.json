@@ -473,5 +473,23 @@
       "dueAt": "2026-12-06T19:18:00.000Z",
       "status": "scheduled"
     }
+  },
+  "post25": {
+    "tg": {
+      "messageId": 115,
+      "at": "2026-12-11T04:00:43.471Z"
+    }
+  },
+  "post26": {
+    "ig": {
+      "bufferId": "6b1b7568661563a3c2816a08",
+      "dueAt": "2026-12-11T17:00:00.000Z",
+      "status": "scheduled"
+    },
+    "x": {
+      "bufferId": "6b1b7569d26164b7b9e5269e",
+      "dueAt": "2026-12-11T17:00:00.000Z",
+      "status": "scheduled"
+    }
   }
 }
