@@ -6,20 +6,20 @@ fa=lambda n:str(n).translate(FA)
 KICK='سیمای خیال'
 TAG='تصویر ساخته‌شده با هوش مصنوعی'
 S=[
- dict(k='img',art='assets/bj_cover.png',kick=True,title='حباب شیشه‌ای',sub='از رمان «حباب شیشه‌ای»، سیلویا پلات'),
- dict(k='text',title='درباره‌ی حباب شیشه‌ای',paras=[
-  '«حباب شیشه‌ای» (۱۹۶۳) تنها رمان سیلویا پلات، شاعر آمریکایی، است. داستان در تابستان ۱۹۵۳ آغاز می‌شود؛ وقتی دختری دانشجو برای کارآموزی در یک مجله به نیویورک می‌آید.',
-  'استر گرین‌وود راوی داستان است. دورین، بتسی و هیلدا هم‌دوره‌های او در مجله‌اند و جِی سی رئیس او در آن‌جاست.',
-  'کنستانتین مترجم هم‌زمان در سازمان ملل است، بادی ویلارد دانشجوی پزشکی و آشنای قدیمی استر، و خانم گرین‌وود مادر او.',
+ dict(k='img',art='assets/bg_cover.png',kick=True,title='بیگانه',sub='از رمان «بیگانه»، آلبر کامو'),
+ dict(k='text',title='درباره‌ی بیگانه',paras=[
+  '«بیگانه» (۱۹۴۲) رمان آلبر کامو است و در الجزیره می‌گذرد. مورسو، کارمندی جوان و راوی داستان، تلگرامی می‌گیرد: مادرش در آسایشگاه سالمندان درگذشته است.',
+  'ماری پیش‌تر ماشین‌نویس اداره‌ی مورسو بوده است. ریمون و سالامانو همسایه‌های اویند؛ سالامانو هشت سال است که با سگش زندگی می‌کند.',
+  'سلست صاحب رستورانی است که مورسو در آن غذا می‌خورد. زنی کوچک‌اندام با رفتاری عجیب هم یک شب آن‌جا سر میز او می‌نشیند. توماس پرز دوست مادر مورسو در آسایشگاه است.',
  ]),
- dict(k='img',art='assets/bj_esther.png',title='استر گرین‌وود'),
- dict(k='img',art='assets/bj_doreen.png',title='دورین'),
- dict(k='img',art='assets/bj_betsy.png',title='بتسی'),
- dict(k='img',art='assets/bj_jaycee.png',title='جِی سی'),
- dict(k='img',art='assets/bj_hilda.png',title='هیلدا'),
- dict(k='img',art='assets/bj_constantin.png',title='کنستانتین'),
- dict(k='img',art='assets/bj_buddy.png',title='بادی ویلارد'),
- dict(k='img',art='assets/bj_mother.png',title='مادر استر'),
+ dict(k='img',art='assets/bg_meursault.png',title='مورسو'),
+ dict(k='img',art='assets/bg_marie.png',title='ماری'),
+ dict(k='img',art='assets/bg_raymond.png',title='ریمون'),
+ dict(k='img',art='assets/bg_salamano.png',title='سالامانو و سگش'),
+ dict(k='img',art='assets/bg_celeste.png',title='سلست'),
+ dict(k='img',art='assets/bg_perez.png',title='توماس پرز'),
+ dict(k='img',art='assets/bg_woman.png',title='زن کوچک‌اندام',sub='در رستوران سلست'),
+ dict(k='img',art='assets/bg_funeral.png',title='تشییع جنازه',sub='توماس پرز، پشت سر کاروان'),
 ]
 N=len(S)
 SIZES={'ig':(1080,1350),'tg':(1280,720),'x':(1600,900)}
