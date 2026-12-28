@@ -584,7 +584,18 @@
       "at": "2026-12-25T17:04:27.886Z"
     }
   },
-  "post30": {},
+  "post30": {
+    "ig": {
+      "bufferId": "6b32340b5e47106afe5ef4f5",
+      "dueAt": "2026-12-29T17:00:00.000Z",
+      "status": "scheduled"
+    },
+    "x": {
+      "bufferId": "6b32340c5e47106afe5ef58b",
+      "dueAt": "2026-12-29T17:00:00.000Z",
+      "status": "scheduled"
+    }
+  },
   "post31": {
     "ig": {
       "bufferId": "6b31181ee1a66c0620c64191",
