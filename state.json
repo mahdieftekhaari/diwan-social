@@ -640,5 +640,16 @@
       "at": "2026-12-27T17:00:02.944Z"
     }
   },
-  "post32": {}
+  "post32": {
+    "ig": {
+      "bufferId": "6b3616112d966fc1e314e8a8",
+      "dueAt": "2027-01-01T17:00:00.000Z",
+      "status": "scheduled"
+    },
+    "x": {
+      "bufferId": "6b3616121ce30ac4b75ed464",
+      "dueAt": "2027-01-01T17:00:00.000Z",
+      "status": "scheduled"
+    }
+  }
 }
